@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>不妊治療・妊娠出産に備えるおすすめ医療保険まとめ</title>
+<style>
+:root {
+  --primary: #e87a90;
+  --primary-light: #fdf2f4;
+  --primary-dark: #c9566d;
+  --accent: #4a90e2;
+  --accent-light: #eef5fc;
+  --green: #2e8b57;
+  --green-light: #eef8f2;
+  --purple: #7c5dfa;
+  --purple-light: #f4f1ff;
+  --danger: #d93025;
+  --text: #333333;
+  --text-sub: #666666;
+  --bg: #fafafa;
+  --card-bg: #ffffff;
+  --border: #eeeeee;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.75;
+  padding: 16px;
+}
+.container {
+  max-width: 740px;
+  margin: 0 auto;
+}
+header {
+  background: linear-gradient(135deg, #f7a1b0 0%, #e87a90 100%);
+  color: #fff;
+  padding: 28px 20px;
+  border-radius: 16px;
+  text-align: center;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(232, 122, 144, 0.25);
+}
+header h1 {
+  font-size: 1.38rem;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+header p {
+  font-size: 0.9rem;
+  opacity: 0.95;
+}
+.card {
+  background: var(--card-bg);
+  border-radius: 14px;
+  padding: 22px 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  border: 1px solid var(--border);
+}
+h2 {
+  font-size: 1.15rem;
+  color: var(--primary-dark);
+  border-left: 4px solid var(--primary);
+  padding-left: 10px;
+  margin-bottom: 14px;
+  line-height: 1.4;
+}
+h3 {
+  font-size: 1.02rem;
+  color: var(--text);
+  margin: 20px 0 8px;
+}
+p {
+  font-size: 0.94rem;
+  margin-bottom: 10px;
+}
+ul {
+  padding-left: 20px;
+  margin-bottom: 12px;
+}
+li {
+  font-size: 0.93rem;
+  margin-bottom: 6px;
+}
+.red-alert {
+  color: var(--danger);
+  font-weight: bold;
+}
+.highlight-box {
+  background: var(--primary-light);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin: 12px 0;
+  border: 1px solid #f5d0d7;
+}
+.highlight-box strong.title {
+  color: var(--primary-dark);
+  display: block;
+  margin-bottom: 4px;
+}
+/* つぶやき・メモ風コメント（黄色背景） */
+.voice-box {
+  background: #fffdf5;
+  border: 1px solid #f3e5ab;
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin: 12px 0;
+  font-size: 0.9rem;
+}
+.voice-box .voice-label {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: bold;
+  color: #8a6d1b;
+  background: #fcf3cf;
+  padding: 2px 9px;
+  border-radius: 12px;
+  margin-bottom: 6px;
+}
+.point-badge {
+  display: inline-block;
+  background: var(--primary);
+  color: #fff;
+  font-size: 0.76rem;
+  font-weight: bold;
+  padding: 2px 9px;
+  border-radius: 20px;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+.blue-badge { background: var(--accent); }
+.green-badge { background: var(--green); }
+.purple-badge { background: var(--purple); }
+
+/* ステップ解説カード */
+.step-box {
+  border: 1px solid #e6e6e6;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 14px;
+  background: #ffffff;
+}
+.step-header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-weight: bold;
+  font-size: 0.98rem;
+  color: var(--primary-dark);
+  margin-bottom: 6px;
+}
+.step-num {
+  background: var(--primary);
+  color: #fff;
+  font-size: 0.75rem;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+.step-num.blue { background: var(--accent); }
+.step-num.green { background: var(--green); }
+.term-list {
+  background: #f9f9fb;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-top: 8px;
+  font-size: 0.89rem;
+}
+.term-list dt {
+  font-weight: bold;
+  color: #222;
+  margin-top: 8px;
+}
+.term-list dt:first-child { margin-top: 0; }
+.term-list dd {
+  color: #555;
+  margin-left: 0;
+  padding-left: 10px;
+  border-left: 2px solid #ddd;
+  margin-top: 3px;
+}
+.status-pill {
+  display: inline-block;
+  font-size: 0.74rem;
+  padding: 1px 7px;
+  border-radius: 4px;
+  font-weight: bold;
+  margin-left: 4px;
+  vertical-align: middle;
+}
+.pill-ok {
+  background: var(--green-light);
+  color: var(--green);
+}
+.pill-vary {
+  background: var(--purple-light);
+  color: var(--purple);
+}
+
+/* テーブル共通 */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 0.88rem;
+}
+th, td {
+  border: 1px solid #e2e2e2;
+  padding: 10px 9px;
+  text-align: left;
+  vertical-align: top;
+}
+th {
+  background-color: var(--primary-light);
+  color: var(--primary-dark);
+  font-weight: bold;
+}
+.sim-table th {
+  background-color: var(--accent-light);
+  color: #2c5e9e;
+  text-align: center;
+}
+.sim-table td {
+  text-align: center;
+}
+.sim-table td:first-child {
+  text-align: left;
+  font-weight: bold;
+  background: #fafafa;
+}
+.breakdown-text {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--text-sub);
+  font-weight: normal;
+  margin-top: 3px;
+}
+
+/* 保険会社カード */
+.company-card {
+  border: 1px solid #e2e2e2;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 14px;
+  background: #fcfcfc;
+}
+.company-card.my-choice {
+  border: 2px solid #f2b5c1;
+  background: #fffafb;
+}
+.company-card.feature-choice {
+  border: 1.5px solid #d5ccff;
+  background: #fcfbff;
+}
+.company-title {
+  font-weight: bold;
+  font-size: 1.03rem;
+  color: #222;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.tag {
+  font-size: 0.74rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: var(--accent-light);
+  color: var(--accent);
+  font-weight: bold;
+}
+.tag-pink {
+  background: var(--primary-light);
+  color: var(--primary-dark);
+}
+.tag-green {
+  background: var(--green-light);
+  color: var(--green);
+}
+.tag-purple {
+  background: var(--purple-light);
+  color: var(--purple);
+}
+.ref-link-row {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #ececec;
+  font-size: 0.82rem;
+  color: var(--text-sub);
+}
+.ref-link-row a {
+  color: var(--accent);
+  text-decoration: none;
+  word-break: break-all;
+}
+.ref-link-row a:hover {
+  text-decoration: underline;
+}
+.my-plan-box {
+  background: #ffffff;
+  border: 1px dashed var(--primary);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-top: 10px;
+  font-size: 0.88rem;
+}
+.my-plan-box.ref-plan {
+  border: 1px dashed #9cc5ad;
+}
+.my-plan-box .box-label {
+  font-weight: bold;
+  color: var(--primary-dark);
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.my-plan-box.ref-plan .box-label {
+  color: var(--green);
+}
+.pay-badge {
+  font-size: 0.74rem;
+  background: var(--primary-light);
+  color: var(--primary-dark);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+.pay-badge.green {
+  background: var(--green-light);
+  color: var(--green);
+}
+.plan-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6px 12px;
+  font-size: 0.86rem;
+  align-items: baseline;
+}
+.plan-grid > div:nth-child(even) {
+  text-align: right;
+  white-space: nowrap;
+}
+.plan-grid .total-row {
+  border-top: 1px solid #eee;
+  padding-top: 6px;
+  margin-top: 4px;
+  font-weight: bold;
+  color: var(--primary-dark);
+  font-size: 0.9rem;
+}
+.my-plan-box.ref-plan .plan-grid .total-row {
+  color: var(--green);
+}
+.sub-price {
+  font-size: 0.78rem;
+  color: var(--text-sub);
+  font-weight: normal;
+}
+
+/* 最終チェック3箇条（刷新デザイン） */
+.checklist-panel {
+  background: linear-gradient(145deg, #fff5f7 0%, #fdf8ff 100%);
+  border: 1.5px solid #f3c6d0;
+  border-radius: 14px;
+  padding: 18px 16px;
+  margin-top: 16px;
+}
+.checklist-panel-title {
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.02rem;
+  color: var(--primary-dark);
+  margin-bottom: 14px;
+  letter-spacing: 0.03em;
+}
+.check-item-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 6px rgba(232, 122, 144, 0.08);
+  border: 1px solid #f7dfe4;
+}
+.check-item-card:last-child {
+  margin-bottom: 0;
+}
+.check-num-circle {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f296a8 0%, #d95d76 100%);
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 0.84rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+}
+.check-item-body {
+  flex: 1;
+}
+.check-item-head {
+  font-weight: bold;
+  font-size: 0.95rem;
+  color: #222;
+  margin-bottom: 2px;
+}
+.check-item-desc {
+  font-size: 0.85rem;
+  color: var(--text-sub);
+  line-height: 1.55;
+}
+
+.note {
+  font-size: 0.82rem;
+  color: var(--text-sub);
+  margin-top: 8px;
+}
+footer {
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--text-sub);
+  margin-top: 24px;
+  padding-bottom: 20px;
+  line-height: 1.65;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+<header>
+  <h1>不妊治療・妊娠出産に備える<br>おすすめ医療保険まとめ</h1>
+  <p>治療の流れと給付金の仕組み・プランの組み方・保険会社比較</p>
+</header>
+
+<!-- 1. 結論とカバーされる範囲 -->
+<div class="card">
+  <h2>1. 結論：なぜ今入っておくべき？＆カバーされる範囲</h2>
+  <p>これから妊活や出産を考える場合、<strong>民間の医療保険が心強い味方</strong>になります。公的保険（3割負担）が適用される不妊治療や、帝王切開・切迫早産などの多くが、民間保険の<strong>「手術給付金・入院給付金」の対象</strong>になるためです。</p>
+
+  <div class="highlight-box">
+    <strong class="title">💡 費用対効果の考え方</strong>
+    ・治療なしで自然に授かり順調に出産できた場合は、支払った保険料の分だけマイナスになります（それが一番理想的なケースです）。<br>
+    ・一方で、いざ<strong>不妊治療（採卵や胚移植）が数回重なったり、妊娠中に切迫早産での入院や帝王切開になったりすると、給付金で保険料を回収できる</strong>ケースが多くあります（具体的な試算は第3章で解説します）。<br>
+    ・<span class="red-alert">【重要】不妊治療の通院歴や検査での異常指摘がつくと加入しづらくなる（または対象外条件がつく）ため、「病院へ行く前（妊活を考え始めた段階）」に検討するのが鉄則です。</span>
+  </div>
+
+  <h3>カバーされる3つのライフステージ</h3>
+  <table>
+    <tr>
+      <th style="width:27%;">① 不妊治療<br><span style="font-weight:normal; font-size:0.8rem;">（公的保険＋先進医療）</span></th>
+      <td>
+        ・<strong>手術給付金対象：</strong>人工授精、採卵術、胚移植術、精巣内精子採取術（TESE）など<br>
+        ・<strong>管理料・保存料（※会社による）：</strong>体外受精・顕微授精管理料、胚培養管理料、胚凍結保存管理料など<br>
+        ・<strong>先進医療（全額自己負担分）：</strong>タイムラプス、SEET法、ERA/EMMA/ALICE検査などの技術料
+      </td>
+    </tr>
+    <tr>
+      <th>② 妊娠中のトラブル</th>
+      <td>
+        ・切迫流産・切迫早産での管理入院<br>
+        ・重症妊娠悪阻（つわり）での入院<br>
+        ・妊娠高血圧症候群、妊娠糖尿病、子宮外妊娠などの治療・入院
+      </td>
+    </tr>
+    <tr>
+      <th>③ 出産時の処置</th>
+      <td>
+        ・帝王切開（予定・緊急ともに手術＋入院の対象）<br>
+        ・吸引分娩・鉗子分娩（異常分娩として手術対象）<br>
+        ・重度の会陰裂傷縫合術、弛緩出血などの処置
+      </td>
+    </tr>
+  </table>
+  <p class="note">※正常分娩（自然分娩）や通常の妊婦健診、不妊治療の検査・薬代のみの日帰り通院は原則対象外です。</p>
+</div>
+
+<!-- 2. 未経験でもわかる不妊治療と給付金の仕組み -->
+<div class="card">
+  <h2>2. ゼロからわかる！不妊治療のステップと給付金の関係</h2>
+  <p>専門用語が多くて分かりにくいため、一般的な治療のステップと、<strong>どのタイミングで保険金が下りるか</strong>を順番に整理しました。</p>
+
+  <div class="step-box">
+    <div class="step-header">
+      <span class="step-num">STEP 1</span> 一般不妊治療（タイミング法・人工授精）
+    </div>
+    <p style="font-size:0.89rem; margin-bottom:4px;">まずは排卵日に合わせて自然妊娠を目指す「タイミング法」から始まり、必要に応じて次のステップへ進みます。</p>
+    <dl class="term-list">
+      <dt>人工授精（AIH） <span class="status-pill pill-ok">基本的にどこの会社も対象</span></dt>
+      <dd>採取・洗浄した精子を排卵のタイミングに合わせて子宮内に注入する処置です。公的保険が適用され、民間医療保険では<strong>行った処置が「外来手術」扱いとなり、1回につき契約した入院日額の◯倍（5倍など）</strong>が給付金として支給されます。</dd>
+    </dl>
+  </div>
+
+  <div class="step-box">
+    <div class="step-header">
+      <span class="step-num blue">STEP 2</span> 生殖補助医療（体外受精・顕微授精）
+    </div>
+    <p style="font-size:0.89rem; margin-bottom:4px;">体の外で卵子と精子を受精させ、育った受精卵（胚）を子宮に戻す治療です。工程ごとに給付金が発生します。</p>
+    <dl class="term-list">
+      <dt>① 採卵術・胚移植術 <span class="status-pill pill-ok">ほぼ全社で確実に対象</span></dt>
+      <dd>卵巣から卵子を取り出す「採卵術」と、受精卵（胚）を子宮に戻す「胚移植術」は、<strong>基本的にどこの保険会社でも手術給付金の対象</strong>になります（日帰りでも外来手術として給付されます）。</dd>
+
+      <dt>② 体外受精・顕微授精 ／ 胚培養・凍結保存 <span class="status-pill pill-vary">会社・時期によって分かれる</span></dt>
+      <dd>取り出した卵子と精子を受精させ、数日間育てて（胚培養）、移植日まで冷凍保存（胚凍結）する工程です。診療報酬上は「管理料」という扱いになるため、<strong>ここも手術給付金の対象に含める会社（メディケア・第一など）と、対象外とする会社</strong>に分かれます。</dd>
+
+      <dt>（男性側）精巣内精子採取術（TESE） <span class="status-pill pill-ok">手術給付金の対象</span></dt>
+      <dd>精液中に精子がいない場合などに、精巣から直接精子を回収する手術です。こちらも手術給付金の対象になります。</dd>
+    </dl>
+  </div>
+
+  <div class="step-box">
+    <div class="step-header">
+      <span class="step-num green">STEP 3</span> 妊娠率を高めるオプション「先進医療」
+    </div>
+    <p style="font-size:0.89rem; margin-bottom:6px;">STEP 2の体外受精などと組み合わせて行う<strong>高度なオプション技術・検査</strong>です。受けるかどうかは個人の選択ですが、着床率の向上や流産リスク軽減を目的に選ばれます。公的保険が使えず<strong>全額自己負担（1回3万〜15万円前後）</strong>になるため、<strong>「先進医療特約」</strong>が役立ちます。</p>
+    <dl class="term-list">
+      <dt>代表的な先進医療メニュー（実費保障の対象）</dt>
+      <dd>
+        ・<strong>タイムラプス培養：</strong>培養器内のカメラで受精卵を連続撮影し、外に出さずストレスなく観察して良好な胚を選ぶ技術<br>
+        ・<strong>SEET法：</strong>移植の数日前に培養液を子宮に入れ、着床しやすい環境に整える方法<br>
+        ・<strong>ERA / EMMA / ALICE検査：</strong>着床に最適なタイミングや子宮内の菌バランス・炎症を調べる検査<br>
+        ・<strong>子宮内膜スクラッチ：</strong>子宮内膜に小さな傷をつけ、修復する力を利用して着床率を高める処置
+      </dd>
+    </dl>
+
+    <div class="voice-box">
+      <span class="voice-label">💬 SNSや体験談で見かけたリアルな声</span><br>
+      ・1回3万〜十数万円と高額なため自費だと迷うものの、<strong>「特約で全額戻るため、できるオプションを迷わずつけられた」</strong>という体験談が多数。<br>
+      ・反対に「独身時代に入ったまま特約をつけ忘れており全額自己負担になった」「簡易プランで後から追加できず後悔した」という声も多いため、加入時の付加が安心。
+    </div>
+  </div>
+</div>
+
+<!-- 3. プラン設計と特約の体系的なまとめ -->
+<div class="card">
+  <h2>3. プラン設計のコツと「特約（オプション）」体系まとめ</h2>
+  <p>医療保険は<strong>「①主契約（ベース）」＋「②特約（オプション）」</strong>の組み合わせで決まります。迷いやすいポイントを体系的にまとめました。</p>
+
+  <h3><span class="point-badge blue-badge">ベースの決め方</span>入院日額は5,000円から選択可能（おすすめは10,000円）</h3>
+  <p>入院日額は5,000円〜15,000円などで設定できますが、この日額が<strong>手術給付金（日額×5倍・10倍・20倍など）を計算する「掛け算の基準」</strong>になります。</p>
+
+  <table class="sim-table">
+    <tr>
+      <th style="width:34%;">もらえる給付金の項目</th>
+      <th style="width:33%;">日額 5,000円プラン</th>
+      <th style="width:33%;">日額 10,000円プラン<br><span style="font-size:0.75rem; color:#d93025;">★おすすめ</span></th>
+    </tr>
+    <tr>
+      <td>外来手術（1回あたり）<span class="breakdown-text">※採卵・胚移植・人工授精など（日額×5倍の例）</span></td>
+      <td><strong>25,000円</strong><span class="breakdown-text">5,000円 × 5倍</span></td>
+      <td><strong>50,000円</strong><span class="breakdown-text">10,000円 × 5倍</span></td>
+    </tr>
+    <tr>
+      <td>採卵1回＋胚移植2回を受けた場合<span class="breakdown-text">※それぞれ別日に実施すれば計3回分として給付</span></td>
+      <td><strong>計 75,000円</strong><span class="breakdown-text">採卵2.5万＋移植2.5万×2回</span></td>
+      <td><strong>計 150,000円</strong><span class="breakdown-text">採卵5万＋移植5万×2回</span></td>
+    </tr>
+    <tr>
+      <td>帝王切開（入院7日＋手術10倍の例）<span class="breakdown-text">※女性特約なしの基本ベースでの計算</span></td>
+      <td><strong>計 85,000円</strong><span class="breakdown-text">入院(5,000円×7日)＋手術5万</span></td>
+      <td><strong>計 170,000円</strong><span class="breakdown-text">入院(10,000円×7日)＋手術10万</span></td>
+    </tr>
+  </table>
+  <p class="note">※採卵術・胚移植術は別日に実施すれば原則それぞれ手術給付金の対象（計3回分）になりますが、同日に複数の手術を行った場合は高い方1つ分のみの支給となります。</p>
+
+  <div class="voice-box">
+    <span class="voice-label">💭 日額をいくらにするかの決め方（私なりの結論）</span><br>
+    ・無理なく払える保険料ラインと、欲しい給付金ラインのバランス次第。<br>
+    ・治療が発生しない場合は日額5,000円でも保険料分はマイナスになる一方、保険はそもそも「起きたときの備え」。<strong>治療が発生したときのリターンが大きいため、個人的には日額10,000円以上がおすすめ。</strong>
+  </div>
+
+  <h3><span class="point-badge">体系整理</span>つけるべき特約（オプション）一覧表</h3>
+  <p>「〇〇レディ」などの<strong>女性向けプラン</strong>を選ぶと、最初から「女性疾病特約」がセットになっているのが一般的です。そこへ必要な特約を組み合わせます。</p>
+  <table>
+    <tr>
+      <th style="width:28%;">先進医療特約<br><span class="tag tag-pink">必須級</span></th>
+      <td>
+        <strong>内容：</strong>先進医療の技術料を通算2,000万円まで実費保障（＋一時金がつく会社もあり）。<br>
+        <strong>目安費用：</strong>月100円〜200円程度。<br>
+        <strong>注意点：</strong><span class="red-alert">契約時にしかつけられない（後から中途付加できない）会社が多い</span>ため、契約時に必ず付加してください。
+      </td>
+    </tr>
+    <tr>
+      <th>女性疾病特約<br><span class="tag">レディ系は標準装備</span></th>
+      <td>
+        <strong>内容：</strong>帝王切開や切迫早産だけでなく、<strong>乳がん・子宮筋腫・卵巣のう腫・子宮内膜症など、女性に多い病気全般</strong>での入院・手術を手厚くカバーします（通常の入院日額に＋5,000円〜10,000円上乗せ）。<br>
+        <strong>ポイント：</strong>女性向けプラン（キュア・レディ等）なら最初からセットになっています。
+      </td>
+    </tr>
+    <tr>
+      <th>入院一時金特約<br><span class="tag tag-green">あると安心</span></th>
+      <td>
+        <strong>内容：</strong>日帰り〜1泊の入院でも、<strong>「入院したら固定で10万円」のようにまとまった一時金</strong>が支給されるオプションです。<br>
+        <strong>メリット：</strong>通常の入院給付金は「日額×入院日数」の掛け算であるため、数日の短期入院だと数万円しか出ず、差額ベッド代や諸費用をカバーしきれない場合があります。一時金があると短期入院でも固定額を受け取れるのが強みです。
+      </td>
+    </tr>
+    <tr>
+      <th>通院特約<br><span class="tag tag-purple">余裕があれば</span></th>
+      <td>
+        <strong>内容：</strong>入院を伴う治療の「退院後の通院」1日につき数千円が支給されます。<br>
+        <strong>注意点：</strong><span class="red-alert">不妊治療の通院のみ（入院なし）では対象外</span>となるのが一般的です。帝王切開や切迫早産で入院した後の通院フォロー向けです。
+      </td>
+    </tr>
+  </table>
+</div>
+
+<!-- 4. 状況別のおすすめ保険会社比較 -->
+<div class="card">
+  <h2>4. 状況別：おすすめの保険会社比較（約款ベース）</h2>
+  <p>保険会社選びで最も重要なチェックポイントが<strong>「免責期間（不担保期間）の有無」</strong>です。「加入後2年間は不妊治療の対象外」というルールがある会社と、すぐ使える会社があるため、ご自身のスケジュールに合わせて選択します。</p>
+  <p class="note" style="margin-top:-4px; margin-bottom:12px;">※管理料の対象範囲や細かい支払条件は改定されることがあるため、<strong>最新の正確な情報は必ず各社公式サイトの「ご契約のしおり・約款」をご確認ください。</strong></p>
+
+  <!-- グループA：免責期間なし -->
+  <h3><span class="point-badge blue-badge">すぐ治療するかも</span>A. 免責期間（2年待ち）がない会社</h3>
+  <p>契約成立（責任開始）後すぐに治療が始まっても保障対象になります。</p>
+
+  <div class="voice-box">
+    <span class="voice-label">🙋‍♀️ 私の選択（2社加入の理由とおすすめの考え方）</span><br>
+    ・私は直近で治療が発生する可能性が高く、治療が起きた際はほぼ確実にプラスへ持っていける給付金額を優先。<br>
+    ・何もなかった場合の保険料マイナスを覚悟のうえ、<strong>出産後に見直し・解約する前提で「オリックス生命」と「メディケア生命」の2社に加入</strong>。<br>
+    ・ただし2社加入は毎月の固定費負担も大きくなるため、<strong>通常は1社で手厚く設計する方針が無難でおすすめ。</strong>
+  </div>
+
+  <!-- オリックス生命 -->
+  <div class="company-card my-choice">
+    <div class="company-title">
+      ① オリックス生命「キュア・ネクスト / キュア・レディ・ネクスト」
+      <span class="tag">免責期間なし</span>
+      <span class="tag tag-pink">加入した保険①</span>
+    </div>
+    <ul>
+      <li><strong>特徴：</strong>不妊治療に関する一律の2年免責期間がなく、告知をクリアできれば契約直後から採卵術・胚移植術・人工授精・TESEなどの手術が保障対象です。</li>
+      <li><strong>先進医療の給付：</strong>技術料を<strong>通算2,000万円まで実費保障</strong>。さらに、先進医療給付金が支払われる療養を受けた際、<strong>技術料の10%相当額（1療養につき上限50万円）の「先進医療一時金」</strong>も支給されます（※固定額ではなく技術料の10%）。</li>
+      <li><strong>注意点：</strong><span class="red-alert">先進医療特約は「新規契約時のみ」付加可能で後から追加できません。</span>また、2026年末の取扱変更により、新規契約等では胚培養・凍結保存などの管理料は対象外（直接の手術処置が対象）となる点に注意が必要です。</li>
+    </ul>
+
+    <div class="my-plan-box">
+      <div class="box-label">
+        <span>📝 私が加入したプラン（キュア・レディ・ネクスト）</span>
+        <span class="pay-badge">半年払契約</span>
+      </div>
+      <div class="plan-grid">
+        <div>・主契約（入院日額）：<strong>10,000円</strong>（60日型・終身）</div><div>15,940円 <span class="sub-price">(月約2,657円)</span></div>
+        <div>・女性入院特約（日額）：<strong>5,000円上乗せ</strong>（60日型）</div><div>2,490円 <span class="sub-price">(月約415円)</span></div>
+        <div>・入院一時金特約：<strong>100,000円</strong>（1回の入院につき）</div><div>5,570円 <span class="sub-price">(月約928円)</span></div>
+        <div>・先進医療特約（2018）：<strong>技術料実費（通算2,000万円）＋一時金10%</strong></div><div>598円 <span class="sub-price">(月約100円)</span></div>
+        <div class="total-row">半年払 合計保険料</div><div class="total-row">24,598円 (月額換算 約4,100円)</div>
+      </div>
+    </div>
+
+    <div class="ref-link-row">
+      🔗 公式約款・ご契約のしおり確認先：<a href="https://www.orixlife.co.jp/customer/clause/" target="_blank" rel="noopener noreferrer">オリックス生命 約款一覧ページ</a>
+    </div>
+  </div>
+
+  <!-- メディケア生命 -->
+  <div class="company-card my-choice">
+    <div class="company-title">
+      ② メディケア生命「新メディフィットA（エース）」
+      <span class="tag">免責期間なし</span>
+      <span class="tag tag-pink">加入した保険②</span>
+    </div>
+    <ul>
+      <li><strong>特徴：</strong>住友生命グループ。不妊治療の2年免責がなく、必要な特約を細かくカスタマイズできます。</li>
+      <li><strong>対象範囲＆先進医療の強み：</strong>採卵・胚移植などの手術に加え、<strong>胚培養管理料・胚凍結保存管理料などの管理料も対象</strong>（※約款所定）。さらに先進医療特約は<strong>「技術料の実費保障＋固定の一時金15万円」</strong>と手厚い設計です。</li>
+    </ul>
+
+    <div class="my-plan-box">
+      <div class="box-label">
+        <span>📝 私が加入したプラン（新メディフィットA）</span>
+        <span class="pay-badge">月払契約</span>
+      </div>
+      <div class="plan-grid">
+        <div>・主契約（入院日額）：<strong>10,000円</strong>（60日型・終身）</div><div>2,280円</div>
+        <div>・女性医療特約（入院・手術型）：<strong>日額5,000円上乗せ</strong></div><div>705円</div>
+        <div>・入院一時給付特約：<strong>100,000円</strong></div><div>940円</div>
+        <div>・先進医療・患者申出療養特約：<strong>技術料実費＋一時金15万円</strong></div><div>140円</div>
+        <div class="total-row">月額 合計保険料</div><div class="total-row">4,065円</div>
+      </div>
+    </div>
+
+    <div class="ref-link-row">
+      🔗 公式約款・ご契約のしおり確認先：<a href="https://www.medicarelife.com/management/stipulation/" target="_blank" rel="noopener noreferrer">メディケア生命 ご契約のしおり・約款ページ</a>
+    </div>
+  </div>
+
+  <!-- チューリッヒ生命 -->
+  <div class="company-card">
+    <div class="company-title">
+      ③ チューリッヒ生命「終身医療保険プレミアムZ / Z Lady」
+      <span class="tag">主契約は免責なし</span>
+      <span class="tag tag-green">保険料が業界最安水準</span>
+    </div>
+    <ul>
+      <li><strong>特徴：</strong>主契約の不妊治療手術・入院については<strong>2年の免責期間なしで対象</strong>となり、かつ<strong>毎月の保険料を業界最安水準に抑えられる</strong>のが最大の魅力です。</li>
+      <li><strong>注意点（回数制限・一部免責あり）：</strong><br>
+        ・<strong>先進医療特約の制限：</strong>技術料そのもの（通算2,000万円枠）は実費保障されますが、技術料とは別に支給される一時金（先進医療支援給付金：技術料の10%相当・上限15万円）は、<span class="red-alert">「同一の先進医療による療養につき最初の1回のみ（一連の療養を1回とみなす）」という制限</span>があります。他社（オリックス等）なら条件を満たす療養ごとに都度一時金が支給されますが、チューリッヒは同じ先進医療（タイムラプス等）を複数回の移植で使っても一時金は初回のみとなります。<br>
+        ・<strong>女性専用オプション（特定不妊治療支援給付金）：</strong>この特約をつける場合、<span class="red-alert">「契約日から2年（24ヶ月）経過後」かつ「通算1回のみ（日額5,000円プランなら5万円／10,000円プランなら10万円）」</span>の制限があります（無事故給付金の判定にも免責ルールあり）。
+      </li>
+    </ul>
+
+    <div class="my-plan-box ref-plan">
+      <div class="box-label">
+        <span>💰 参考保険料（私が加入したプランとほぼ同条件で試算した場合）</span>
+        <span class="pay-badge green">月払契約</span>
+      </div>
+      <div class="plan-grid">
+        <div>・保障内容目安：<strong>入院日額10,000円＋女性特約＋一時金10万＋先進医療</strong></div><div>―</div>
+        <div class="total-row">月払 合計保険料（参考）</div><div class="total-row">3,664円</div>
+      </div>
+    </div>
+
+    <div class="voice-box" style="margin-bottom:0;">
+      <span class="voice-label">💭 検討メモ</span><br>
+      毎月の保険料が他社より圧倒的に安いため、最終候補として最後まで迷った1社。固定費を最優先で抑えたい場合は非常に有力。
+    </div>
+    <div class="ref-link-row">
+      🔗 公式約款・ご契約のしおり確認先：<a href="https://www.zurichlife.co.jp/faq/others/clause" target="_blank" rel="noopener noreferrer">チューリッヒ生命 Web約款ページ</a>
+    </div>
+  </div>
+
+  <!-- グループB：免責期間あり -->
+  <h3><span class="point-badge purple-badge">2年以上先を見据える・特典重視</span>B. 免責期間（2年）はあるが、保障・お祝い金が優秀な会社</h3>
+  <p>「妊活は2年ほど先だが早めに備えておきたい」「健康だったときのお祝い金や、対象範囲の広さを重視したい」という場合には、以下の3社が非常に魅力的です。</p>
+
+  <!-- 第一生命 -->
+  <div class="company-card feature-choice">
+    <div class="company-title">
+      ④ 第一生命「ジャスト（医療保険）」
+      <span class="tag tag-purple">2年免責あり</span>
+      <span class="tag">対象範囲がとても広い</span>
+    </div>
+    <ul>
+      <li><strong>免責ルール：</strong><span class="red-alert">契約日から2年間は不妊症治療を目的とする手術等が対象外（2年不担保）</span>となります。</li>
+      <li><strong>魅力：</strong>2年経過後の保障範囲が広く、人工授精・採卵・胚移植・TESEはもちろん、<strong>体外受精・顕微授精管理料、胚培養管理料、胚凍結保存管理料、精子凍結保存管理料まで</strong>幅広く手術給付金の対象として明記されています。対面でしっかり相談したい方にも向いています。</li>
+    </ul>
+    <div class="ref-link-row">
+      🔗 公式約款・ご契約のしおり確認先：<a href="https://dl-shiori.jp/100.html" target="_blank" rel="noopener noreferrer">第一生命「ジャスト」ご契約のしおり・約款</a>
+    </div>
+  </div>
+
+  <!-- はなさく生命 -->
+  <div class="company-card feature-choice">
+    <div class="company-title">
+      ⑤ はなさく生命「はなさく医療（女性医療特約付加）」
+      <span class="tag tag-purple">2年免責あり</span>
+      <span class="tag tag-green">2年ごとの検診お祝い金あり</span>
+    </div>
+    <ul>
+      <li><strong>免責ルール：</strong>日本生命グループ。<span class="red-alert">女性医療特約における特定不妊治療の手術給付金は、契約日から2年経過後</span>からお支払い対象になります。</li>
+      <li><strong>魅力：</strong>2年ごとに乳がん検診または子宮頸がん検診を受診して異常指摘がなければ、<strong>「健康検診祝金（1万円）」</strong>が何度でも受け取れます。女性特有の病気や帝王切開の保障も手厚く、保険料もリーズナブルでバランスに優れています。</li>
+    </ul>
+    <div class="ref-link-row">
+      🔗 公式約款・ご契約のしおり確認先：<a href="https://www.life8739.co.jp/customer/shiori" target="_blank" rel="noopener noreferrer">はなさく生命 ご契約のしおり・約款ページ</a>
+    </div>
+  </div>
+
+  <!-- 太陽生命 -->
+  <div class="company-card feature-choice">
+    <div class="company-title">
+      ⑥ 太陽生命「保険組曲Best / スマ保険（医療保険）」
+      <span class="tag tag-purple">2年免責あり</span>
+      <span class="tag tag-pink">妊娠・出産特化プランも有</span>
+    </div>
+    <ul>
+      <li><strong>免責ルール：</strong><span class="red-alert">契約日から2年以内の不妊治療関連の手術・入院は対象外（2年不担保）</span>となります。</li>
+      <li><strong>魅力：</strong>2年経過後は公的保険適用の不妊治療手術（採卵・移植・人工授精など）がしっかりカバーされるほか、<strong>「妊娠中でも申し込める出産保険・妊娠保険（2年満期・満期お祝い金あり）」</strong>も展開しており、妊娠・出産期の保障に強い保険会社です。</li>
+    </ul>
+    <div class="ref-link-row">
+      🔗 公式約款・ご契約のしおり確認先：<a href="https://yakkan.taiyo-seimei.co.jp/" target="_blank" rel="noopener noreferrer">太陽生命 Web版ご契約のしおり・約款</a>
+    </div>
+  </div>
+</div>
+
+<!-- 5. まとめ -->
+<div class="card">
+  <h2>5. まとめ：状況別のおすすめ選び方</h2>
+  <p>ご自身の妊活タイミングや重視したいポイントに合わせて、まずは<strong>1社で手厚く設計する方針</strong>を基本に選んでみてください。</p>
+
+  <table>
+    <tr>
+      <th style="width:36%;">タイプ・重視するポイント</th>
+      <th>おすすめの保険会社</th>
+    </tr>
+    <tr>
+      <td><strong>すぐ妊活・不妊治療を始めるかも</strong><br><span style="font-weight:normal; font-size:0.8rem;">（管理料まで広くカバーしたい）</span></td>
+      <td><strong>メディケア生命「新メディフィットA」</strong><br><span style="font-size:0.82rem; color:#555;">免責なし＋管理料対象＋先進医療一時金15万円が手厚い</span></td>
+    </tr>
+    <tr>
+      <td><strong>すぐ妊活するかも＆女性疾病も手厚く</strong><br><span style="font-weight:normal; font-size:0.8rem;">（帝王切開や女性特有の病気も重視）</span></td>
+      <td><strong>オリックス生命「キュア・レディ・ネクスト」</strong><br><span style="font-size:0.82rem; color:#555;">免責なし＋女性特約のバランスが良く安心感が高い</span></td>
+    </tr>
+    <tr>
+      <td><strong>すぐ妊活するかも＆保険料は最安がいい</strong><br><span style="font-weight:normal; font-size:0.8rem;">（固定費をとにかく抑えたい）</span></td>
+      <td><strong>チューリッヒ生命「プレミアムZ / Z Lady」</strong><br><span style="font-size:0.82rem; color:#555;">主契約の免責なしで業界最安水準の保険料</span></td>
+    </tr>
+    <tr>
+      <td><strong>妊活は2年以上先・お祝い金や広さ重視</strong><br><span style="font-weight:normal; font-size:0.8rem;">（健康なうちの特典も欲しい）</span></td>
+      <td><strong>はなさく生命</strong>（2年ごとの検診祝金1万円）<br><strong>第一生命</strong>（2年後の不妊治療・管理料のカバー範囲が広い）</td>
+    </tr>
+  </table>
+
+  <div class="checklist-panel">
+    <div class="checklist-panel-title">✨ 申し込み前の最終チェック 3箇条</div>
+
+    <div class="check-item-card">
+      <div class="check-num-circle">1</div>
+      <div class="check-item-body">
+        <div class="check-item-head">病院へ行く前（健康なうち）に申し込む</div>
+        <div class="check-item-desc">一度でも不妊治療の通院歴や検査での異常指摘がつくと、部位不担保などの特別条件がつきやすくなります。</div>
+      </div>
+    </div>
+
+    <div class="check-item-card">
+      <div class="check-num-circle">2</div>
+      <div class="check-item-body">
+        <div class="check-item-head">「先進医療特約」は契約時に必ずつける</div>
+        <div class="check-item-desc">後から中途付加できない会社が多いため、最初の申し込み手続きの際に忘れずセットしておきましょう。</div>
+      </div>
+    </div>
+
+    <div class="check-item-card">
+      <div class="check-num-circle">3</div>
+      <div class="check-item-body">
+        <div class="check-item-head">「免責期間（2年待ち）」と「管理料の対象有無」を約款で確認する</div>
+        <div class="check-item-desc">ご自身の妊活スケジュールと照らし合わせ、最新の公式「ご契約のしおり・約款」で支払条件を確認してから確定させましょう。</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  ※本まとめは2026年時点の一般的な約款・商品概要をもとに作成した個人メモ・比較資料です。<br>
+  ご契約時期やプラン、過去の通院歴（告知内容）によって保障対象や特別条件が異なるため、<br>
+  <strong>正確な最新情報は必ず各社公式サイトの「ご契約のしおり・約款」をご確認ください。</strong>
+</footer>
+</div>
+
+</body>
+</html>
